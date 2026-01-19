@@ -1,0 +1,137 @@
+* {
+  padding: 0%;
+  margin: 0%;
+}
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  background: #f8fafc;
+  color: #111827;
+}
+.container {
+  width: 100%;
+  overflow: hidden;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 10px;
+  /* position: fixed;
+  width: 100%;
+  z-index: 999; */
+}
+
+header .left_header,
+.right_header {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+svg {
+  cursor: pointer;
+}
+.discoverbutton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+  border: none;
+  background: transparent;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.discoverbutton:hover {
+  background: #f1f1f1;
+}
+
+.discoverbutton svg {
+  fill: #111827;
+}
+.righ_header {
+  display: flex;
+  align-items: center;
+}
+
+.righ_header > div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.righ_header button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+}
+.profilUser {
+  border: 1px solid grey;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 999px;
+}
+.profilUser button {
+  background: transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  padding: 2px 2px;
+}
+.profilUser:hover {
+  background: #f1f5f9;
+}
+
+.icon {
+  fill: #111827;
+}
+button.icons {
+  display: flex;
+  align-items: center;
+}
+button.icons img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding-left: 4px;
+}
+#menu-icon {
+  display: none;
+}
+@media (max-width: 768px) {
+  header {
+    gap: 10px;
+    display: flex;
+  }
+  header > div {
+    gap: 20px;
+  }
+  header .discoverbutton,
+  header .icon1 {
+    display: none;
+  }
+  #menu-icon {
+    display: block;
+    font-size: 30px;
+  }
+  .inputGroup.labelinput,
+  .search-btn {
+    display: none;
+  }
+  .profilUser {
+    border: none;
+  }
+}
